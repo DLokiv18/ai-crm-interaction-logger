@@ -21,7 +21,7 @@ app.add_middleware(
 )
 
 # ---------------- GROQ ----------------
-# client = Groq(api_key="")
+# client = Groq(api_key="Enter your API Here")
 
 # ---------------- MYSQL ----------------
 db = mysql.connector.connect(
