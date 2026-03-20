@@ -1,0 +1,148 @@
+.Main{
+    padding: 50px;
+    height: 100vh;
+    width: 90vw;
+    display: flex;
+    position: relative;
+    background-color: whitesmoke;
+}
+.Left_Div{
+    overflow-y: auto;
+    height:100vh;
+    width:800px;
+    position: absolute;
+    left:20px;
+    top:30px;
+    background-color:white;
+    border-radius: 6px;
+    padding:25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    
+
+}
+.Right_Div{
+    height:100vh;
+    width:350px;
+    position: absolute;
+    right: 30px;
+}
+.Heading{
+    font-size: 28px;
+    font-weight: 600;
+}
+.Input_style{
+    width:350px;
+    height:39px;
+    border-radius: 5px;
+    background-color:whitesmoke;
+    border:2px solid black;
+    
+
+}
+.Input_style::placeholder{
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 400;
+    color:black;
+}
+.First_box{
+    border:2px solid black;
+    width:500px;
+    height:100px;
+}
+.Second_box{
+    border:2px solid black;
+    width:500px;
+    height:100px;
+}
+.Input_style1{
+    width:250px;
+    height:39px;
+    border-radius: 5px;
+    background-color:whitesmoke;
+    border:2px solid black;
+}
+.Right_Div {
+  width: 500px;
+  top:30px;
+}
+
+/* Card */
+.ai-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #e5e7eb;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Heading */
+.ai-heading {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.ai-subtext {
+  font-size: 20px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* Info box */
+.ai-box {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Input section */
+.ai-input-section {
+  display: flex;
+  gap: 8px;
+}
+
+.ai-input-section input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.ai-input-section button {
+  padding: 8px 12px;
+  background: #6b7280;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.Input_style2{
+  width:650px;
+  height:39px;
+  border-radius: 5px;
+  background-color:whitesmoke;
+  border:2px solid black;
+}
+.Input_style1::placeholder{
+  font-size: 20px;
+    font-style: italic;
+    font-weight: 400;
+    color:black;
+}
+textarea {
+  font-size: 20px;
+  font-style: Google Inter;
+  color:#4f46e5;
+}
+input{
+  font-size: 20px;
+  font-style: Google Inter;
+  color:#4f46e5;
+}
